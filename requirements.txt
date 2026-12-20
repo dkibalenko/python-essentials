@@ -17,6 +17,8 @@ pydantic==2.13.4
 
 # ── Testing: pytest/ ─────────────────────────────────────────
 pytest>=8.3
+pytest-mock==3.17.0      # pytest/testing_lab: mocker fixture
+factory_boy==3.3.3       # pytest/testing_lab: test data factories (pulls in Faker)
 
 # ── Memory profiling: dict_set/2sets/memory_tracemalloc ──────
 memory-profiler==0.61.0
